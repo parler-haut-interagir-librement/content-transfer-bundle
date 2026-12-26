@@ -6,6 +6,12 @@ All notable changes to `phil/content-transfer-bundle` will be documented in this
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+
 ## 0.1.0-alpha - 2026-12-18
 
 ### Added
@@ -66,4 +72,3 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 - The export answers `400` to a package whose media files pass 64 MiB in base 64, counted before each file is read,
   instead of filling the memory of the source site (audit P-54). The `SourceSiteInterface` of the application takes
   the new `$maxBytes` of `phil/content-transfer`.
-

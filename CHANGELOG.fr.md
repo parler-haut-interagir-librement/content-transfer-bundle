@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=cd895ca7a0ff1c8dc97d2ec55547c0d84a46abcebbffa171885df662a187e6f7 -->
+<!-- phil-dev source-sha256=aebd760874fbb6d06efa237e9c2dfb9c33efd87e8db61b8a1458aa95b8af9dcc -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/content-transfer-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/safe-http` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.1.
 
 ## 0.1.0-alpha - 2026-12-18
 
@@ -70,4 +76,3 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 - L'export répond `400` à un paquet dont les fichiers médias dépassent 64 Mio en base 64, comptés avant la lecture de
   chaque fichier, au lieu de remplir la mémoire du site source (audit P-54). Le `SourceSiteInterface` de l'application
   prend le nouveau `$maxBytes` de `phil/content-transfer`.
-
